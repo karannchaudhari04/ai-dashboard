@@ -9,7 +9,6 @@ import Analytics from "./pages/Analytics"; // Example page, adjust as needed
 import Users from "./pages/Users"; // Example page, adjust as needed
 import Profile from "./pages/Profile"; // Profile page
 
-
 export default function App() {
   
   return (
